@@ -57,7 +57,7 @@ iOS, Android, MacOs
 Made for the .NET MAUI Beautiful UI Challenge
 
 ## Images Preview
-![Project mockup](https://github.com/Strypper/mauisland/blob/main/showcases/projectmockup.png?raw=true)
+![Project mockup](https://github.com/Strypper/mauisland/blob/main/showcases/version_2.0/summary_slide.png?raw=true)
 
 ## Platforms
 iOS, Android, WinUI and Tizen
